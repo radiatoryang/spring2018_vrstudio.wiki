@@ -12,8 +12,8 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## HOMEWORK, due January 29
 - watch Star Trek: The Next Generation episode 1x15 “11001001”
      - if you're doing reading responses, please post a Slack message or post in "#week1_homework" with short 2-4 sentence responses to:
-           1. according to the episode, how are holodeck programs created?
-           2. according to the episode, what are the limitations of the holodeck?
-           3. according to the episode, which details "immerse" the younger guy ("Riker") and which details immerse the older bald guy ("Picard")
-           4. finally, what do you think is the "lesson" of this episode?
+<pre>1. according to the episode, how are holodeck programs created?
+2. according to the episode, what are the limitations of the holodeck?
+3. according to the episode, which details "immerse" the younger guy ("Riker") and which details immerse the older bald guy ("Picard")
+4. finally, what do you think is the "lesson" of this episode?</pre>
 - play: The Lab (Vive cart)
