@@ -12,7 +12,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## HOMEWORK, due January 29
 - play: The Lab (on the Vive cart)... we'll have it running during lab, but you can also check it out and use it from the Game Library
 - watch Star Trek: The Next Generation episode 1x15 “11001001” (via Hulu, Netflix, or wherever)
-     - if you're doing reading responses, please post a Slack message or post in "#week1_homework" with short ~2-4 sentence responses to:
+     - if you're doing reading responses, please post a Slack message or post in "#week1_homework" with 1-3 sentence responses for each question
 <pre>1. according to the episode, how are holodeck programs created and modified?
 2. according to the episode, what are the limitations of the holodeck?
 3. according to the episode, which details "immerse" the younger guy ("Riker"), and which details immerse the older bald guy ("Picard")
