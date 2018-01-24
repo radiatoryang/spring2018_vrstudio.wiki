@@ -10,6 +10,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ## HOMEWORK, due January 29
+![](http://images2.onionstatic.com/avclub/3405/21/16x9/1200.jpg)
 - play: The Lab (on the Vive cart)... we'll have it running during lab, but you can also check it out and use it from the Game Library outside of class
 - install and update: Unity 2017.3 on your laptop... VERY IMPORTANT FOR MACBOOK USERS: when you install Unity, make sure you also install the Windows build target, or else you won't be able to do any VR!!!
 - watch Star Trek: The Next Generation episode 1x15 “11001001” (via Hulu, Netflix, or wherever)
