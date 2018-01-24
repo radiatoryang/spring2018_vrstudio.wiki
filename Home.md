@@ -10,7 +10,8 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ## HOMEWORK, due January 29
-- play: The Lab (on the Vive cart)... we'll have it running during lab, but you can also check it out and use it from the Game Library
+- play: The Lab (on the Vive cart)... we'll have it running during lab, but you can also check it out and use it from the Game Library outside of class
+- install and update: Unity 2017.3 on your laptop... VERY IMPORTANT FOR MACBOOK USERS: when you install Unity, make sure you also install the Windows build target, or else you won't be able to do any VR!!!
 - watch Star Trek: The Next Generation episode 1x15 “11001001” (via Hulu, Netflix, or wherever)
      - if you're doing reading responses, please post a Slack message or post in "#week1_homework" with 1-3 sentence responses for each question
 <pre>1. according to the episode, how are holodeck programs created and modified?
