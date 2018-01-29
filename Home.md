@@ -13,14 +13,14 @@ Class Slack: https://spring2018vrstudio.slack.com
 ![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
 
 - watch: [Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4)
-- make: a simple non-VR "cave allegory" in Unity... remember, the goal is for you to make a simple 3D scene to review Unity
+- make: a simple non-VR "cave allegory" in Unity... remember, the goal is for you to make a simple 3D scene to review how to use Unity
      - terrain tool is banned; instead, gray-box it with cubes
      - add a shadow-casting point light + particle system as a "fire"
      - add simple code to make puppets move back and forth
      - add 3D Text objects to label each part of the cave
      - camera perspective is up to you
+     - when you are done, **post 1-3 screenshots to #week2_homework in Slack**
 - play: Google Earth (on Vive or Oculus cart)
-
 
 ***
 
