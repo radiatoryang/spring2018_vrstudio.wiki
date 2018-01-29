@@ -13,6 +13,9 @@ Class Slack: https://spring2018vrstudio.slack.com
 ![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
 
 - watch: [Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4)
+<pre>1. in the Allegory, what does sunlight symbolize?
+2. in the Allegory, why does the freed prisoner go back into the cave?
+3. do you think VR is like the cave? why or why not?</pre>
 - make: a simple non-VR "cave allegory" in Unity... remember, the goal is for you to make a simple 3D scene to review how to use Unity
      - terrain tool is banned; instead, gray-box it with cubes
      - add a shadow-casting point light + particle system as a "fire"
