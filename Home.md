@@ -12,7 +12,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## WEEK 2 HOMEWORK, due Feb 5
 ![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
 
-- watch: [Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4)
+- watch: [Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4) and/or read https://en.wikipedia.org/wiki/Allegory_of_the_Cave
 <pre>1. in the Allegory, what does sunlight symbolize?
 2. in the Allegory, why does the freed prisoner go back into the cave?
 3. do you think VR is like the cave? why or why not?</pre>
