@@ -8,6 +8,19 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ***
+## WEEK 3 HOMEWORK, due Feb 12
+make a small Unity VR scene that evokes an idea / an artwork from VR history
+![](http://mycours.es/gamedesign2016/files/2016/09/Cineorama-1900-1024x726.jpg)
+- first, read A Brief History of Virtual Reality (art history) http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/
+<pre>RESPOND WITH 1-2 SENTENCES FOR EACH:
+- is large format painting actually part of a tradition of VR?
+- is VR a "gesamtkunstwerk"?
+- is Disneyland a virtual reality? agree or disagree? why or why not?
+- moving images like panoramas / 3D movies / sensoramas == dignified respected art form?... what do you think prevented wider adoption of those technologies?</pre>
+- then, use Oculus Medium (or Google Blocks + Vive) to sculpt/model a 3D object related to the reading, and export it into Unity ( [full guide here](https://software.intel.com/en-us/blogs/2017/07/05/sculpting-3d-assets-in-vr-using-oculus-medium)
+- make a small Unity scene in VR... no code or interaction required, but try to make it into an interesting space to witness in VR
+
+***
 
 ## WEEK 2 HOMEWORK, due Feb 5
 ![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
