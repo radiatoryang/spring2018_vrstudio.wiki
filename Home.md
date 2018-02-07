@@ -18,7 +18,8 @@ make a small Unity VR scene that evokes an idea / an artwork from VR history
 - is Disneyland a virtual reality? agree or disagree? why or why not?
 - moving images like panoramas / 3D movies / sensoramas == dignified respected art form?... what do you think prevented wider adoption of those technologies?</pre>
 - then, use Oculus Medium (or Google Blocks + Vive) to sculpt/model a 3D object related to the reading, and export it into Unity ( [full guide here](https://software.intel.com/en-us/blogs/2017/07/05/sculpting-3d-assets-in-vr-using-oculus-medium)
-- make a small Unity scene in VR... no code or interaction required, but try to make it into an interesting space to witness in VR
+- make a small Unity scene in VR that evokes an idea or artwork from the reading... no code or interaction required, but try to make it into an interesting space to witness in VR
+- fallback mouselook code from class is here: [FallbackMouseLook.cs](https://github.com/radiatoryang/spring2018_vrstudio/blob/master/week03_introtovr/Assets/scripts/FallbackMouseLook.cs)
 
 ***
 
