@@ -8,6 +8,16 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ***
+
+## WEEK 4 HOMEWORK, due Feb 21 (no class on Feb 19)
+- watch VR Interface Design Pre-Vis Methods video, by Mike Alger (Google) https://www.youtube.com/watch?v=id86HeV-Vb8
+<pre>- based on the numbers in the video, what viewing angles, field of view, and distance makes for a comfortable VR experience?
+- are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
+- he's making an argument for "pre-vis" design methods, e.g. paper prototyping or something, before going into VR... do you think you would paper prototype your VR experiences? why / when / why not?</pre>
+- based on the code we discussed in class, build a short small VR prototype with a GAZE INTERACTION... the GAZE INTERACTION should be (1) obvious, respond to being gazed at, (2) non-instantaneous (e.g. it should take like 1 second for it to register)
+
+***
+
 ## WEEK 3 HOMEWORK, due Feb 12
 make a small Unity VR scene that evokes an idea / an artwork from VR history
 ![](http://mycours.es/gamedesign2016/files/2016/09/Cineorama-1900-1024x726.jpg)
