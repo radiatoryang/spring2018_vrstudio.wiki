@@ -10,6 +10,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ## WEEK 4 HOMEWORK, due Feb 21 (no class on Feb 19)
+![](https://lh3.googleusercontent.com/88gBPNLnsqP5hPI3czRba4TWfPqp6DVofuH9ScpisNDfxrCaaJ2cSHksLH2-JyuCgTU1rBVDS9AJPBdyH9tAkv07kI32tq8SwO07acn9o_MUwX9XX14WRYH-hCJOgSLXTRs84i4)
 - watch VR Interface Design Pre-Vis Methods video, by Mike Alger (Google) https://www.youtube.com/watch?v=id86HeV-Vb8 ... submit reading responses in Slack for:
 <pre>- based on the numbers in the video, what viewing angles, field of view, and distance makes for a comfortable VR experience?
 - are there any guidelines that strike you as "yes that is good info" or "no that is bullshit"?
