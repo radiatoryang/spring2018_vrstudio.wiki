@@ -16,6 +16,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 - are there any guidelines that strike you as "yes that is good info" or "no that is bullshit"?
 - he's making an argument for "pre-vis" design methods, e.g. paper prototyping or something, before going into VR... do you think you would paper prototype your VR experiences? why / when / why not?</pre>
 - based on the code we discussed in class, build a short small VR prototype with a GAZE INTERACTION... the GAZE INTERACTION should be (1) obvious, respond to being gazed at, (2) non-instantaneous (e.g. it should take like 1 second for it to register)
+- play Space Pirate Trainer (on Oculus or Vive)
 
 ***
 
