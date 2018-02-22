@@ -9,6 +9,17 @@ Class Slack: https://spring2018vrstudio.slack.com
 
 ***
 
+## WEEK 5 HOMEWORK, due Feb 26
+- start working on an initial prototype for your midterm project: **VR game / experience that uses the motion controller in a meaningful way**... for your final project, you'll choose whether to (a) work on a VR capstone/thesis, (b) continue your midterm project, or (c) try working with a different idea or group
+- you can collaborate with classmates if you want (suggestion: create a Slack and invite me and Hosni to it so we can help)
+- read/watch: "Designing for Room Scale VR" (~60 min) https://www.youtube.com/watch?v=U8mku0JvuLI ... reading response questions:
+<pre>- what is "presence"? what do you think is the difference between presence vs. immersion?
+- what is "tomato presence"? why is it a good design pattern?
+- according to the level design section (17:00-26:00), what is the ideal play space design and why?</pre>
+- play: (nothing, since we didn't have a full lab session)
+
+***
+
 ## WEEK 4 HOMEWORK, due Feb 21 (no class on Feb 19)
 ![](https://lh3.googleusercontent.com/88gBPNLnsqP5hPI3czRba4TWfPqp6DVofuH9ScpisNDfxrCaaJ2cSHksLH2-JyuCgTU1rBVDS9AJPBdyH9tAkv07kI32tq8SwO07acn9o_MUwX9XX14WRYH-hCJOgSLXTRs84i4)
 - watch VR Interface Design Pre-Vis Methods video, by Mike Alger (Google) https://www.youtube.com/watch?v=id86HeV-Vb8 ... submit reading responses in Slack for:
