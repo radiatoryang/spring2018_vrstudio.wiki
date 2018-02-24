@@ -7,7 +7,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## WEEK 5 HOMEWORK, due Feb 26
 - start working on an initial prototype for your midterm project: **VR game / experience that uses the motion controller in a meaningful way**... for your final project, you'll choose whether to (a) work on a VR capstone/thesis, (b) continue your midterm project, or (c) try working with a different idea or group
      - you can collaborate with classmates if you want (suggestion: create a Slack channel and invite me and Hosni to it so we can help)
-     - UPLOAD 1 WIP SCREENSHOT (from VR or Unity editor) of your prototype to Slack
+     - **UPLOAD 1 WIP SCREENSHOT (from VR or Unity editor) of your prototype to Slack**
 - read/watch: "Designing for Room Scale VR" (~60 min) https://www.youtube.com/watch?v=U8mku0JvuLI ... reading response questions:
 <pre>- what is "presence"? what do you think is the difference between presence vs. immersion?
 - what is "tomato presence"? why is it a good design pattern?
