@@ -4,8 +4,10 @@ Class Slack: https://spring2018vrstudio.slack.com
 
 ***
 ## WEEK 6 HOMEWORK, due Mar 5
-- focus on main core interactions, prototype a proof of concept! (this is due in 2 weeks!)... be ready to playtest next week
-- play: Job Simulator (very important!)
+- focus on main core interactions, prototype a proof of concept!
+- (next week is last week of class before spring break; your prototype is due in 2 weeks!)
+- be ready to playtest next week
+- play: Job Simulator (very important key game!)
 
 ***
 ***
