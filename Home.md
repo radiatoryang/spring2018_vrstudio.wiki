@@ -3,6 +3,12 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ***
+## WEEK 6 HOMEWORK, due Mar 5
+- focus on main core interactions, prototype a proof of concept! (this is due in 2 weeks!)... be ready to playtest next week
+- play: Job Simulator (very important!)
+
+***
+***
 
 ## WEEK 5 HOMEWORK, due Feb 26
 - start working on an initial prototype for your midterm project: **VR game / experience that uses the motion controller in a meaningful way**... for your final project, you'll choose whether to (a) work on a VR capstone/thesis, (b) continue your midterm project, or (c) try working with a different idea or group
