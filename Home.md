@@ -3,7 +3,7 @@ Class Slack: https://spring2018vrstudio.slack.com
 ***
 
 ## NO CLASS, MARCH 12-16 (spring break)... NO CLASS, MARCH 19-23 (gdc)
-- although there is no class, use GDC week as extra time to iterate on your midterm project and record documentation
+- although there is no class, use GDC week as extra time to iterate on your midterm project and record documentation... if you're going to GDC and won't have time during GDC, then try to do this before GDC (which means you may have to scope down your project and cut features)
 
 ## WEEK 7 HOMEWORK, midterm deliverable due March 19 @ 11:59 PM EST (Monday)
 **record video documentation of your midterm prototype (5 minutes? 10 minutes max) with dev commentary**
