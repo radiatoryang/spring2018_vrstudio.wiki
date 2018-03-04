@@ -2,6 +2,8 @@ Class Slack: https://spring2018vrstudio.slack.com
 
 ***
 
+## NO CLASS, MARCH 12-16 (spring break)... NO CLASS, MARCH 19-23 (gdc)
+
 ## WEEK 7 HOMEWORK, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
 **record video documentation of your midterm prototype (5 minutes? 10 minutes max) with dev commentary**
 * record in OBS on the VR cart, with a webcam view ("Video Device Capture") + an in-game view (use Window Capture or Display Capture) like we practiced in class... borrow a webcam from Brendan Byrne http://nyugamecenter.info/staff
