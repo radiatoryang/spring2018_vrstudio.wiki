@@ -2,6 +2,20 @@ Class Slack: https://spring2018vrstudio.slack.com
 
 ***
 
+## FINAL PROJECT
+make something good in VR
+
+- option A: a BFA capstone / MFA thesis that primarily uses VR
+- option B: finish and polish your midterm project
+- option C: prototype a new project concept
+- option D: join another group, collaborate on a different idea
+
+### play: A Short History of the Gaze by Molleindustria (only on Oculus cart)
+
+### watch: Ways of Seeing, pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
+
+***
+
 ## NO CLASS, MARCH 12-16 (spring break)... NO CLASS, MARCH 19-23 (gdc)
 - although there is no class, use GDC week as extra time to iterate on your midterm project and record documentation... if you're going to GDC and won't have time during GDC, then try to do this before GDC (which means you may have to scope down your project and cut features)
 
