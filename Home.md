@@ -13,6 +13,9 @@ make something good in VR
 ### play: A Short History of the Gaze by Molleindustria (only on Oculus cart)
 
 ### watch: Ways of Seeing, pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
+<pre>what is the difference between "naked" and "nude"? (3:55) 
+what is the "hypocrisy" of the vanity / mirror? (7:55)
+what do they mean by "nudity is a disguise"? (9:00) (17:54-19:03)</pre>
 
 ***
 
