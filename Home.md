@@ -9,14 +9,14 @@ make something good in VR
 
 ### playtest on April 9
 - iterate on your final project
-- on Slack #week10_homework, post ONE SCREENSHOT of your progress / what you worked on, and write a short sentence about what you did
+- **on Slack #week10_homework, post ONE SCREENSHOT of your progress / what you worked on,** and write a short sentence about what you did
 
 ### read: "Narrative As Virtual Reality", first part of chapter 1 (pg 25-39) (PDF is on Slack!)
 this reading is about "what does the word VIRTUAL even mean"? there are three sections to this:
 - what are the different origins / understandings of "virtual"? (pg 25-27)
 - what does Ryan mean by "virtual as fake"? (pg 28-34)
 - what does Ryan mean by "virtual as potential"? (pg 35-39)
-- on Slack #week10_homework, post reading responses
+- **on Slack #week10_homework, post reading responses**
 
 ### play: Superhot VR (Oculus cart)
 - play at least a level or two, maybe start from the beginning
