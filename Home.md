@@ -5,10 +5,25 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## FINAL PROJECT
 make something good in VR
 
-- option A: a BFA capstone / MFA thesis that primarily uses VR
-- option B: finish and polish your midterm project
-- option C: prototype a new project concept
-- option D: join another group, collaborate on a different idea
+## week 10 homework, due April 9
+
+### playtest on April 9
+- iterate on your final project
+- on Slack #week10_homework, post ONE SCREENSHOT of your progress / what you worked on, and write a short sentence about what you did
+
+### read: "Narrative As Virtual Reality", first part of chapter 1 (pg 25-39) (PDF is on Slack!)
+this reading is about "what does the word VIRTUAL even mean"? there are three sections to this:
+- what are the different origins / understandings of "virtual"? (pg 25-27)
+- what does Ryan mean by "virtual as fake"? (pg 28-34)
+- what does Ryan mean by "virtual as potential"? (pg 35-39)
+- on Slack #week10_homework, post reading responses
+
+### play: Superhot VR (Oculus cart)
+- play at least a level or two, maybe start from the beginning
+
+***
+
+## week 9 homework, due April 2
 
 ### play: A Short History of the Gaze by Molleindustria (only on Oculus cart)
 
