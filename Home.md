@@ -18,8 +18,8 @@ this reading is about "what does the word VIRTUAL even mean"? there are three se
 - what does Ryan mean by "virtual as potential"? (pg 35-39)
 - **on Slack #week10_homework, post reading responses**
 
-### play: Superhot VR (Oculus cart)
-- play at least a level or two, maybe start from the beginning
+### play: Chocolate (Oculus cart)
+- this is a 3-5 minute VR music video, widely regarded as one of the best VR music video things ever made
 
 ***
 
