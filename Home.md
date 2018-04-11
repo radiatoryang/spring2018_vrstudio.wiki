@@ -5,6 +5,23 @@ Class Slack: https://spring2018vrstudio.slack.com
 ## FINAL PROJECT
 make something good in VR
 
+## week 11 homework, due April 16
+- iterate on your final project
+- **on Slack #week11_homework, post ONE SCREENSHOT of your progress / what you worked on,** and write a short sentence about what you did
+
+### read: "Coffeehouse Conversations pt 1" (PDF is on Slack!)
+this reading asks "what is a simulation" and "what does it mean to simulate?"
+- what do they mean by "computational glasses" to understand a "simulated hurricane"? (pg. 4)
+- "Why couldn't you build a machine that could feel nothing [...] but that could think and make complex decisions anyway?" (pg. 9)
+- "To me, mistake making is a sign of high intelligence" -- why do they say that? (pg. 14)
+- **on Slack #week11_homework, post reading responses**
+
+### play: Superhot VR (in SteamVR via Oculus or Vive cart)
+- this is thought to be the best VR game?
+- try to play and complete at least 1 level
+
+***
+
 ## week 10 homework, due April 9
 
 ### playtest on April 9
