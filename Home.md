@@ -2,10 +2,12 @@ Class Slack: https://spring2018vrstudio.slack.com
 
 ***
 
-## FINAL PROJECT
+# FINAL PROJECT
 make something good in VR
 
-## week 11 homework, due April 16
+***
+
+# week 11 homework, due April 16
 - iterate on your final project
 - **on Slack #week11_homework, post ONE SCREENSHOT of your progress / what you worked on,** and write a short sentence about what you did
 
