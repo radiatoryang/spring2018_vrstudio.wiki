@@ -8,7 +8,6 @@ make something good in VR
 ***
 
 # week 12 homework, due April 23
-- iterate on final project
 
 ### prepare for playtest on Monday, April 23!
 
