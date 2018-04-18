@@ -10,6 +10,7 @@ make something good in VR
 # week 12 homework, due April 23
 
 ### prepare for playtest on Monday, April 23!
+upload 1 image + 1 sentence about what you're working on to Slack #week12_homework
 
 ### read: "Hamlet on the Holodeck" ch. 4 (PDF is on Slack!)
 what does "immersion" mean exactly?
