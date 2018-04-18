@@ -7,6 +7,20 @@ make something good in VR
 
 ***
 
+# week 12 homework, due April 23
+- iterate on final project
+
+### prepare for playtest on Monday, April 23!
+
+### read: "Hamlet on the Holodeck" ch. 4 (PDF is on Slack!)
+what does "immersion" mean exactly?
+
+- according to Murray, what is immersive (or not) about the "believe in fairies" scene in Peter Pan? pg 100, pg 115 (compare: https://www.youtube.com/watch?v=A6IKaLF4Fqc vs https://youtu.be/crfY4i1EEM8?t=2m30s vs https://www.youtube.com/watch?v=278ui3dh7lw )
+- according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)... what changes would make it much more, or much less, immersive?
+- according to Murray, what is "the active creation of belief"? (pg. 110)... compare the 1994 Star Trek TNG interactive VR tour (https://www.youtube.com/watch?v=qM03L4Mx01g) with a 2015 Star Trek TNG tour in Unreal Engine 4 (https://youtu.be/l28KDuRrPYU?t=8m30s)... which would say Murray is more immersive and why, and/or, how do both still fail as immersive places?
+
+***
+
 # week 11 homework, due April 16
 - iterate on your final project
 - **on Slack #week11_homework, post ONE SCREENSHOT of your progress / what you worked on,** and write a short sentence about what you did
