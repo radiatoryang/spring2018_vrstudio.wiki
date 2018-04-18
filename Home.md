@@ -13,7 +13,7 @@ make something good in VR
 upload 1 image + 1 sentence about what you're working on to Slack #week12_homework
 
 ### read: "Hamlet on the Holodeck" ch. 4 (PDF is on Slack!)
-what does "immersion" mean exactly?
+what does "immersion" mean exactly? upload your responses to Slack #week12_homework
 
 - according to Murray, what is immersive (or not) about the "believe in fairies" scene in Peter Pan? pg 100, pg 115 (compare: https://www.youtube.com/watch?v=A6IKaLF4Fqc vs https://youtu.be/crfY4i1EEM8?t=2m30s vs https://www.youtube.com/watch?v=278ui3dh7lw )
 - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)... what changes would make it much more, or much less, immersive?
