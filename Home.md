@@ -6,6 +6,19 @@ Class Slack: https://spring2018vrstudio.slack.com
 make something good in VR
 
 ***
+<!--
+# week 13 homework, due April 30
+
+### NO CLASS ON WEDNESDAY, APRIL 25
+- Robert has to go to Berlin early :( if you would like help on something, please DM Hosni via Slack (and maybe meet him at school)
+
+### prepare for playtest on April 30
+- I'm going to be encouraging you to scope down / cut unfinished features / polish what you have
+- April 30 is Week 14, the second-to-last week of the semester!
+- we'll discuss final project deliverables next week, but it's basically (1) in-VR demo video and (2) 250-500 word design statement
+-->
+
+***
 
 # week 12 homework, due April 23
 
