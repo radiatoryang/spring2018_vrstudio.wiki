@@ -11,11 +11,12 @@ make something good in VR
 
 ### ROBERT WON'T BE AROUND ON WEDNESDAY, APRIL 25
 - Robert has to go to Berlin early :(
-- please ATTEND CLASS and work for a bit / check-in with Hosni, but you can leave early if you want
+- please ATTEND CLASS and work for a bit / check-in with Hosni, but you can leave early if you want (after 5:00pm)
 
 ### prepare for playtest on April 30
 - scope down / cut unfinished features!
 - April 30 is Week 14, the second-to-last week of the semester!
+- post 1 WIP screenshot + 1 sentence work description in #week13_homework after Wednesday
 - we'll discuss final project deliverables next week, but it's basically (1) in-VR demo video and (2) 250-500 word design statement about what you made
 
 ***
