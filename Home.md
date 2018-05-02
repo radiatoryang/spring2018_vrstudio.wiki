@@ -26,10 +26,10 @@ make something good in VR
 - don't misuse academic language... just pretend you are talking to me, and then write down the words you say
 - tell us: 
 
-(1) describe the project, what does the player do?
+<pre>(1) describe the project, what does the player do?
 (2) your intent / goals for the project, and any inspirations or design precedents
 (3) what did playtesters do and say? 
-(4) what problems did you encounter, and how did you solve or not-solve them?
+(4) what problems did you encounter, and how did you solve or not-solve them?</pre>
 
 <!--
 # week 13 homework, due April 30
