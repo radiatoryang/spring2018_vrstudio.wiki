@@ -22,8 +22,9 @@ make something good in VR
 
 ## design statement
 - one per student, in your own words
-- 150 words (undergrad), 300 words + cite 1 reading (graduate)
+- 150 words (undergrad)... 300 words + cite 1 reading (graduate)
 - don't misuse academic language... just pretend you are talking to me, and then write down the words you say
+- upload as PDF to #final channel on Slack
 - tell us: 
 
 <pre>(1) describe the project... what does the player do? what is it about?
