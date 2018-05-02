@@ -7,6 +7,30 @@ make something good in VR
 
 ***
 
+# week 14 homework, due May 14
+- May 2: more playtest / work time
+- May 7: last playtest, last day of class
+- May 14: design statement + video documentation due at 11:59 PM EST
+
+## video
+- one per group
+- 3-7 minutes
+- record in OBS, with (1) webcam view and (2) in-VR view
+- you can say commentary as you record, or you can dub commentary afterwards
+- you do not have to edit this video or make it fancy, it just has to document all your main features / main content clearly
+- upload to YouTube or Vimeo (don't upload to Slack, the video player is bad) and post a link to it in #final
+
+## design statement
+- one per student, in your own words
+- 150 words (undergrad), 300 words + cite 1 reading (graduate)
+- don't misuse academic language... just pretend you are talking to me, and then write down the words you say
+- tell us: 
+(1) describe the project, what does the player do?
+(2) your intent / goals for the project, and any inspirations or design precedents
+(3) what did playtesters do and say? 
+(4) what problems did you encounter, and how did you solve or not-solve them?
+
+<!--
 # week 13 homework, due April 30
 
 ### ROBERT WON'T BE AROUND ON WEDNESDAY, APRIL 25
@@ -166,3 +190,5 @@ make a small Unity VR scene that evokes an idea / an artwork from VR history
 2. according to the episode, what are the limitations of the holodeck?
 3. according to the episode, which details "immerse" the younger guy ("Riker"), and which details immerse the older bald guy ("Picard")
 4. finally, what do you think is the "lesson" of this episode?</pre>
+
+-->
