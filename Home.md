@@ -25,6 +25,7 @@ make something good in VR
 - 150 words (undergrad), 300 words + cite 1 reading (graduate)
 - don't misuse academic language... just pretend you are talking to me, and then write down the words you say
 - tell us: 
+
 (1) describe the project, what does the player do?
 (2) your intent / goals for the project, and any inspirations or design precedents
 (3) what did playtesters do and say? 
